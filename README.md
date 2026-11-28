@@ -1,3 +1,21 @@
+# FGCS – Customized Implementation
+
+A customized implementation of [Falcon Ground Control Station](https://github.com/FalconGCS/FGCS).
+
+This repository contains my modifications and enhancements to the original open-source project, focusing on:
+
+- **IP Camera Integration:** Added IP camera streaming capabilities.
+- **Video Settings:** Implemented a dedicated video settings interface.
+- **Dashboard:** Integrated live camera streaming into the dashboard.
+- **Mission Planner:** Enhanced mission planning components and functionality.
+- **UI/UX:** Modified sidebar architecture, navigation and custom UI components.
+
+## Original Project
+
+This project is based on [FalconGCS/FGCS](https://github.com/FalconGCS/FGCS).
+
+All original project copyrights and licensing terms are retained. Modifications are maintained in this fork.
+
 # FGCS
 
 Falcon Ground Control Station.
